@@ -1,11 +1,48 @@
 {
   "version": 2,
-  "dgSpecHash": "iDK6lFq0UBI=",
+  "dgSpecHash": "wUCWDEKgXPg=",
   "success": true,
   "projectFilePath": "C:\\Users\\EPIS\\curso-matricula-app\\backend\\backend.csproj",
   "expectedPackageFiles": [
-    "C:\\Users\\EPIS\\.nuget\\packages\\microsoft.aspnetcore.openapi\\10.0.3\\microsoft.aspnetcore.openapi.10.0.3.nupkg.sha512",
-    "C:\\Users\\EPIS\\.nuget\\packages\\microsoft.openapi\\2.0.0\\microsoft.openapi.2.0.0.nupkg.sha512"
+    "C:\\Users\\EPIS\\.nuget\\packages\\bcrypt.net-next\\4.0.3\\bcrypt.net-next.4.0.3.nupkg.sha512",
+    "C:\\Users\\EPIS\\.nuget\\packages\\microsoft.aspnetcore.authentication.jwtbearer\\10.0.0-preview.2.25164.1\\microsoft.aspnetcore.authentication.jwtbearer.10.0.0-preview.2.25164.1.nupkg.sha512",
+    "C:\\Users\\EPIS\\.nuget\\packages\\microsoft.data.sqlite.core\\10.0.0-preview.2.25163.8\\microsoft.data.sqlite.core.10.0.0-preview.2.25163.8.nupkg.sha512",
+    "C:\\Users\\EPIS\\.nuget\\packages\\microsoft.entityframeworkcore\\10.0.0-preview.2.25163.8\\microsoft.entityframeworkcore.10.0.0-preview.2.25163.8.nupkg.sha512",
+    "C:\\Users\\EPIS\\.nuget\\packages\\microsoft.entityframeworkcore.abstractions\\10.0.0-preview.2.25163.8\\microsoft.entityframeworkcore.abstractions.10.0.0-preview.2.25163.8.nupkg.sha512",
+    "C:\\Users\\EPIS\\.nuget\\packages\\microsoft.entityframeworkcore.relational\\10.0.0-preview.2.25163.8\\microsoft.entityframeworkcore.relational.10.0.0-preview.2.25163.8.nupkg.sha512",
+    "C:\\Users\\EPIS\\.nuget\\packages\\microsoft.entityframeworkcore.sqlite\\10.0.0-preview.2.25163.8\\microsoft.entityframeworkcore.sqlite.10.0.0-preview.2.25163.8.nupkg.sha512",
+    "C:\\Users\\EPIS\\.nuget\\packages\\microsoft.entityframeworkcore.sqlite.core\\10.0.0-preview.2.25163.8\\microsoft.entityframeworkcore.sqlite.core.10.0.0-preview.2.25163.8.nupkg.sha512",
+    "C:\\Users\\EPIS\\.nuget\\packages\\microsoft.extensions.apidescription.server\\6.0.5\\microsoft.extensions.apidescription.server.6.0.5.nupkg.sha512",
+    "C:\\Users\\EPIS\\.nuget\\packages\\microsoft.extensions.dependencymodel\\10.0.0-preview.2.25163.2\\microsoft.extensions.dependencymodel.10.0.0-preview.2.25163.2.nupkg.sha512",
+    "C:\\Users\\EPIS\\.nuget\\packages\\microsoft.identitymodel.abstractions\\8.8.0\\microsoft.identitymodel.abstractions.8.8.0.nupkg.sha512",
+    "C:\\Users\\EPIS\\.nuget\\packages\\microsoft.identitymodel.jsonwebtokens\\8.8.0\\microsoft.identitymodel.jsonwebtokens.8.8.0.nupkg.sha512",
+    "C:\\Users\\EPIS\\.nuget\\packages\\microsoft.identitymodel.logging\\8.8.0\\microsoft.identitymodel.logging.8.8.0.nupkg.sha512",
+    "C:\\Users\\EPIS\\.nuget\\packages\\microsoft.identitymodel.protocols\\8.0.1\\microsoft.identitymodel.protocols.8.0.1.nupkg.sha512",
+    "C:\\Users\\EPIS\\.nuget\\packages\\microsoft.identitymodel.protocols.openidconnect\\8.0.1\\microsoft.identitymodel.protocols.openidconnect.8.0.1.nupkg.sha512",
+    "C:\\Users\\EPIS\\.nuget\\packages\\microsoft.identitymodel.tokens\\8.8.0\\microsoft.identitymodel.tokens.8.8.0.nupkg.sha512",
+    "C:\\Users\\EPIS\\.nuget\\packages\\microsoft.openapi\\1.6.22\\microsoft.openapi.1.6.22.nupkg.sha512",
+    "C:\\Users\\EPIS\\.nuget\\packages\\sqlitepclraw.bundle_e_sqlite3\\2.1.10\\sqlitepclraw.bundle_e_sqlite3.2.1.10.nupkg.sha512",
+    "C:\\Users\\EPIS\\.nuget\\packages\\sqlitepclraw.core\\2.1.10\\sqlitepclraw.core.2.1.10.nupkg.sha512",
+    "C:\\Users\\EPIS\\.nuget\\packages\\sqlitepclraw.lib.e_sqlite3\\2.1.10\\sqlitepclraw.lib.e_sqlite3.2.1.10.nupkg.sha512",
+    "C:\\Users\\EPIS\\.nuget\\packages\\sqlitepclraw.provider.e_sqlite3\\2.1.10\\sqlitepclraw.provider.e_sqlite3.2.1.10.nupkg.sha512",
+    "C:\\Users\\EPIS\\.nuget\\packages\\swashbuckle.aspnetcore\\7.3.2\\swashbuckle.aspnetcore.7.3.2.nupkg.sha512",
+    "C:\\Users\\EPIS\\.nuget\\packages\\swashbuckle.aspnetcore.swagger\\7.3.2\\swashbuckle.aspnetcore.swagger.7.3.2.nupkg.sha512",
+    "C:\\Users\\EPIS\\.nuget\\packages\\swashbuckle.aspnetcore.swaggergen\\7.3.2\\swashbuckle.aspnetcore.swaggergen.7.3.2.nupkg.sha512",
+    "C:\\Users\\EPIS\\.nuget\\packages\\swashbuckle.aspnetcore.swaggerui\\7.3.2\\swashbuckle.aspnetcore.swaggerui.7.3.2.nupkg.sha512",
+    "C:\\Users\\EPIS\\.nuget\\packages\\system.identitymodel.tokens.jwt\\8.8.0\\system.identitymodel.tokens.jwt.8.8.0.nupkg.sha512"
   ],
-  "logs": []
+  "logs": [
+    {
+      "code": "NU1603",
+      "level": "Warning",
+      "message": "backend depende de Microsoft.AspNetCore.Authentication.JwtBearer (>= 10.0.0-preview.2.25163.8), pero no se encontró Microsoft.AspNetCore.Authentication.JwtBearer 10.0.0-preview.2.25163.8. Microsoft.AspNetCore.Authentication.JwtBearer 10.0.0-preview.2.25164.1 se resolvió en su lugar.",
+      "projectPath": "C:\\Users\\EPIS\\curso-matricula-app\\backend\\backend.csproj",
+      "warningLevel": 1,
+      "filePath": "C:\\Users\\EPIS\\curso-matricula-app\\backend\\backend.csproj",
+      "libraryId": "Microsoft.AspNetCore.Authentication.JwtBearer",
+      "targetGraphs": [
+        "net10.0"
+      ]
+    }
+  ]
 }
